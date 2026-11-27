@@ -56,7 +56,7 @@ const portals: PortalOption[] = [
   {
     role: 'admin',
     label: 'MSAMB Govt Admin',
-    name: 'Govt of Maharashtra',
+    name: 'State Agricultural Admin',
     badge: 'Price Stabilization & Oversight',
     route: '/admin/dashboard',
     icon: Landmark,
@@ -125,19 +125,19 @@ export const DemoModeBar: React.FC = () => {
 
   return (
     <aside
-      aria-label="Official Government of Maharashtra Utility Bar"
+      aria-label="Official Agricultural Portal Utility Bar"
       className="w-full bg-white text-[#17231D] border-t-2 border-t-[#1F6B45] border-b border-[#E5E7E2] text-xs h-10 sm:h-11 px-3 sm:px-6 relative z-50 select-none flex items-center justify-between flex-nowrap shadow-xs"
     >
-      {/* Left: Official Maharashtra Government & Department (English) */}
+      {/* Left: Department & Portal Info */}
       <div className="flex items-center gap-2.5 min-w-0 shrink">
-        {/* Government Emblem Insignia */}
+        {/* Emblem Insignia */}
         <div className="flex items-center gap-2 shrink-0">
           <div className="w-5 h-5 rounded-md bg-[#F7F5EF] border border-[#C78A24]/60 flex items-center justify-center text-[#C78A24] font-extrabold text-[9px] tracking-tight shadow-xs">
-            MH
+            KS
           </div>
           <div className="flex items-baseline gap-1.5 whitespace-nowrap">
             <span className="text-[12px] font-extrabold tracking-tight text-[#17231D] uppercase">
-              Government of Maharashtra
+              KrishiSetu
             </span>
           </div>
         </div>

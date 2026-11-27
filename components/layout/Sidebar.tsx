@@ -144,8 +144,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ onCloseMobile }) => {
         </div>
 
         <div className="text-[10px] text-[#6B746D] leading-tight text-center">
-          <p className="font-semibold text-[#17231D]">Maharashtra State Agri Marketing</p>
-          <p className="mt-0.5">Government of Maharashtra</p>
+          <p className="font-semibold text-[#17231D]">State Agri Marketing Portal</p>
         </div>
       </div>
     </aside>

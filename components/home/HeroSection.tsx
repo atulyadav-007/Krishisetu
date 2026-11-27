@@ -138,7 +138,7 @@ export default function HeroSection() {
             </span>
             <span className="text-[#E5E7E2]">|</span>
             <span className="text-[#6B746D] hidden sm:inline">
-              Government of Maharashtra • Statutory Agricultural Marketing Infrastructure
+              Statutory Agricultural Marketing Infrastructure
             </span>
           </div>
 

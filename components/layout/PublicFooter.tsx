@@ -18,7 +18,7 @@ export const PublicFooter: React.FC = () => {
             </p>
             <div className="flex items-center gap-1.5 text-[11px] text-[#1F6B45] font-semibold pt-1">
               <ShieldCheck className="w-4 h-4" />
-              <span>Government of Maharashtra Initiative</span>
+              <span>Agricultural Market Linkage Initiative</span>
             </div>
           </div>
 
@@ -118,7 +118,7 @@ export const PublicFooter: React.FC = () => {
         {/* Bottom copyright row */}
         <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-[#5A665E]">
           <p>
-            © 2026 KrishiSetu • Maharashtra State Agricultural Marketing Board (MSAMB) • Government of Maharashtra. All rights reserved.
+            © 2026 KrishiSetu • Maharashtra State Agricultural Marketing Board (MSAMB). All rights reserved.
           </p>
           <div className="flex items-center gap-4">
             <Link href="/admin/grievances" className="hover:text-[#1F6B45]">

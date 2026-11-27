@@ -14,8 +14,8 @@
   --color-krishi-danger: #B94A48;
   --color-krishi-olive: #4A5B45;
 
-  --font-manrope: var(--font-manrope), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-dmsans: var(--font-dmsans), sans-serif;
+  --font-manrope: 'Manrope', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-dmsans: 'DM Sans', sans-serif;
 }
 
 :root {
